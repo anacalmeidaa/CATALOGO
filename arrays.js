@@ -49,11 +49,19 @@ function mostrarProdutos(listaProdutos) {
     precos.textContent = produto[4];
     precos.classList.add('precos');
 
+    let botãoComprar = document.createElement('button');
+    botãoComprar.textContent = 'Adicionar ao Carrinho';
+    botãoComprar.classList.add('botãoComprar');
+    botãoComprar.addEventListener('click', () => {
+        alert('Produto adicionado ao carrinho!');
+    });
+
     div.appendChild(titulo);
     div.appendChild(imagem);
     div.appendChild(desc);
     div.appendChild(tipo);
     div.appendChild(precos);
+    div.appendChild(botãoComprar);
 
     divPrincipal.appendChild(div);
     });
