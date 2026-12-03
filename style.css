@@ -36,11 +36,7 @@ h1 {
 }
 
 .catalogo {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 1.25rem;
-    color: #B7B7B7;
+    color: #e6e3e3;
     max-width: 75rem;
     margin: 0 auto;
     padding: 1.25rem 1rem 2.5rem;
@@ -52,7 +48,7 @@ h1 {
     flex-wrap: wrap;
     justify-content: center;
     align-items: stretch;
-    gap: 1.25rem;
+    gap: 1.30rem;
     width: 100%;
     margin-top: 1.25rem;
 }
@@ -86,7 +82,8 @@ h1 {
     height: 12.5rem;
     object-fit: cover;
     margin: 0.4375rem auto 0.625rem;
-    border-radius: 0.75rem;
+    border: radius 1em;
+    padding-top: 1rem;
 }
 
 .p2 {
@@ -107,6 +104,13 @@ button {
     border-radius: 0.625rem;
     cursor: pointer;
     transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+    background-color: #186415;
+    color: #D2B48A;
 }
 
 .busca {

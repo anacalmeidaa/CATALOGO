@@ -63,18 +63,22 @@ function mostrarProdutos(listaProdutos) {
     divPrincipal.innerHTML = ' ';
 
     listaProdutos.forEach((produto) => {
-    let div = document.createElement('div');
-    div.classList.add('div');
 
-    let titulo = document.createElement('h3');
-    titulo.textContent = produto[0];
-    titulo.classList.add('titulo');
+let coluna = document.createElement('div');
+coluna.classList.add('col-12', 'col-md-6', 'col-lg-4', 'mb-4');
+let div = document.createElement('div');
+
+div.classList.add('div');
 
     let imagem = document.createElement('img');
     imagem.src = produto[1];
     imagem.alt = produto [0];
     imagem.classList.add('imagem');
     
+    let titulo = document.createElement('h3');
+    titulo.textContent = produto[0];
+    titulo.classList.add('titulo');
+
     let desc = document.createElement('p');
     desc.textContent = produto[2];
     desc.classList.add('p1');
@@ -101,7 +105,8 @@ function mostrarProdutos(listaProdutos) {
     div.appendChild(precos);
     div.appendChild(botãoComprar);
 
-    divPrincipal.appendChild(div);
+    coluna.appendChild(div);
+    divPrincipal.appendChild(coluna);
     });
 };
 
