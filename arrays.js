@@ -65,10 +65,13 @@ function mostrarProdutos(listaProdutos) {
     listaProdutos.forEach((produto) => {
 
 let coluna = document.createElement('div');
-coluna.classList.add('col-12', 'col-md-6', 'col-lg-4', 'mb-4');
+coluna.classList.add('col-12', 'col-md-6', 'mb-4');
 let div = document.createElement('div');
 
-div.classList.add('div');
+div.classList.add('card', 'div');
+
+let conteudo = document.createElement('div');
+conteudo.classList.add('card-body');
 
     let imagem = document.createElement('img');
     imagem.src = produto[1];
@@ -93,17 +96,19 @@ div.classList.add('div');
 
     let botãoComprar = document.createElement('button');
     botãoComprar.textContent = 'Adicionar ao Carrinho';
-    botãoComprar.classList.add('botãoComprar');
+    botãoComprar.classList.add('btn', 'botãoComprar');
     botãoComprar.addEventListener('click', () => {
         alert('Produto adicionado ao carrinho!');
     });
 
-    div.appendChild(imagem);
-    div.appendChild(titulo);
-    div.appendChild(desc);
-    div.appendChild(tipo);
-    div.appendChild(precos);
-    div.appendChild(botãoComprar);
+    conteudo.appendChild(imagem);
+    conteudo.appendChild(titulo);
+    conteudo.appendChild(desc);
+    conteudo.appendChild(tipo);
+    conteudo.appendChild(precos);
+    conteudo.appendChild(botãoComprar);
+
+    div.appendChild(conteudo);
 
     coluna.appendChild(div);
     divPrincipal.appendChild(coluna);
